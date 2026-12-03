@@ -1,5 +1,10 @@
 # Changelog
 
+## [v3.11.0] - 2026-12-03
+
+- Fix: stop declaring psr/container as provided, which made consuming sites drop the real package and break illuminate/contracts
+- Chore: drop the 10up/elasticpress requirement; the ElasticPress integration runs through ep_* filters and sites declare the plugin themselves
+
 ## [v3.10.1] - 2026-11-24
 
 - Fix: keep the block editor's default styles for classic themes with editor styles (WP 7.0)
