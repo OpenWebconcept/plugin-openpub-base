@@ -1,5 +1,10 @@
 # Changelog
 
+## [v4.0.0] - 2026-12-11
+
+- Breaking: drop the `cmb2/cmb2` Composer requirement; sites must require CMB2 themselves
+- Chore: declare CMB2 in the `Requires Plugins` plugin header
+
 ## [v3.11.0] - 2026-12-03
 
 - Fix: stop declaring psr/container as provided, which made consuming sites drop the real package and break illuminate/contracts

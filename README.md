@@ -18,6 +18,14 @@ CMB2 saves this value as 'on' or does not save a value at all when the checkbox 
 When using the metabox.io plugin the value of meta field '\_owc_openpub_expirationdate' was a date + time (2023-02-20 00:00).
 CMB2 saves this value as a timestamp
 
+## Requirements
+
+The following plugins must be installed and active:
+
+- [CMB2](https://wordpress.org/plugins/cmb2/)
+
+Since version 4.0.0 Composer no longer installs CMB2 with this plugin, so the site has to require it itself.
+
 ## Installation
 
 ### For users

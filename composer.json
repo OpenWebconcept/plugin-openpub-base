@@ -23,7 +23,6 @@
   "require": {
     "php": ">=7.4",
     "johnbillion/extended-cpts": "^5.0",
-    "cmb2/cmb2": "^2.11",
     "yahnis-elsts/plugin-update-checker": "^5.0"
   },
   "require-dev": {
