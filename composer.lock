@@ -4,64 +4,8 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a2f459cb09d9d7a40a8e3e3517710034",
+    "content-hash": "57f44c39975a5c0c06609354121a46c1",
     "packages": [
-        {
-            "name": "cmb2/cmb2",
-            "version": "v2.12.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/CMB2/CMB2.git",
-                "reference": "9a3686d42539ee3c1113bd09623f4ffbbee94397"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/CMB2/CMB2/zipball/9a3686d42539ee3c1113bd09623f4ffbbee94397",
-                "reference": "9a3686d42539ee3c1113bd09623f4ffbbee94397",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">7.4"
-            },
-            "require-dev": {
-                "phpunit/phpunit": "^9.6",
-                "yoast/phpunit-polyfills": "^1.1"
-            },
-            "suggest": {
-                "composer/installers": "~1.0"
-            },
-            "type": "wordpress-plugin",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Justin Sternberg",
-                    "email": "justin@dsgnwrks.pro",
-                    "homepage": "https://dsgnwrks.pro",
-                    "role": "Developer"
-                },
-                {
-                    "name": "WebDevStudios",
-                    "email": "contact@webdevstudios.com",
-                    "homepage": "https://github.com/WebDevStudios",
-                    "role": "Developer"
-                }
-            ],
-            "description": "CMB2 is a metabox, custom fields, and forms library for WordPress that will blow your mind.",
-            "homepage": "https://github.com/CMB2/CMB2",
-            "keywords": [
-                "metabox",
-                "plugin",
-                "wordpress"
-            ],
-            "support": {
-                "issues": "https://github.com/CMB2/CMB2/issues",
-                "source": "http://wordpress.org/support/plugin/cmb2"
-            },
-            "time": "2026-05-31T02:21:57+00:00"
-        },
         {
             "name": "johnbillion/args",
             "version": "2.5.0",
