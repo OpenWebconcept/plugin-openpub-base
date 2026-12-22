@@ -1,5 +1,9 @@
 # Changelog
 
+## [v3.11.1] - 2026-12-22
+
+- Fix: resolve PHP 8.4 deprecations
+
 ## [v3.11.0] - 2026-12-03
 
 - Fix: stop declaring psr/container as provided, which made consuming sites drop the real package and break illuminate/contracts
