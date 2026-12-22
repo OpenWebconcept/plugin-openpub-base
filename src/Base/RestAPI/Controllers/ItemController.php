@@ -80,7 +80,7 @@ class ItemController extends BaseController
         ];
     }
 
-    protected function itemQueryBuilder(WP_REST_Request $request = null): Item
+    protected function itemQueryBuilder(?WP_REST_Request $request = null): Item
     {
         $items = new Item();
         $items = $items->query(apply_filters('owc/openpub/rest-api/items/query', $this->getPaginatorParams($request)));
